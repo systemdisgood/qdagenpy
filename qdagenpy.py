@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-
 """
 ===============================================================================
  qdagenpy — Cross-Platform Python 3 AI Agent with In-Process MCP Router
